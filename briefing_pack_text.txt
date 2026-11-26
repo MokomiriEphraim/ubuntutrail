@@ -1,0 +1,298 @@
+Hackathon Candidate Briefing Pack
+Thursday, 26 November 2026 · Safer and Smarter Tourism Innovation Challenge ·
+
+1. Welcome
+Congratulations on being selected for the Safer and Smarter Tourism Innovation Challenge, a one-day
+hackathon. This pack explains what to expect, how the day runs, what you need to bring, and how your
+work will be judged. Please read it before the event and keep it handy on the day.
+Event at a glance (Final programme will be shared before the day)
+
+Date: 26 November 2026
+Registration and breakfast
+Welcome, CTT framing and challenge recap
+Built sprint (various rounds)
+Mentor round (various rounds)
+Working Lunch
+Submission
+Pitches
+Judges deliberate; networking
+Prize-giving
+End
+Location: CAPACITI: Pals Building
+Main contact: Shadly Frans
+
+2. The Challenge
+Your task is to reduce the safety risks and crimes that visitors to Cape Town experience, and to show
+credibly that your intervention would work.
+Safer and Smarter Tourism Innovation Challenge
+How might we use innovation, digital technology and AI to measurably reduce the safety risks and
+crimes experienced by visitors to Cape Town, helping them know who and what to trust, how to verify
+services and information, and where to get help quickly when something goes wrong?
+
+Where visitors are vulnerable today
+•
+•
+•
+•
+•
+
+E-hailing scams, especially driver impersonation, overcharging and card or payment fraud.
+Cape Town International Airport remains a key hotspot, although incidents are increasingly
+reported beyond the airport.
+Airport-to-city transfers remain vulnerable, alongside emerging cases of people posing as
+security officials and passport theft.
+Robbery, theft and burglary remain concerns, although some reporting indicates these have
+declined compared with the previous period.
+After an incident is reported, visitors see limited feedback or outcomes from authorities and
+platforms. This is raised repeatedly.
+
+What we are asking of teams
+Identify where and how visitors are most vulnerable, then develop an intervention that can
+meaningfully reduce that risk. The type of solution is open: AI, digital technology, data, communications,
+behavioural interventions, existing platforms, or a combination.
+This is not a search for the best technology. A targeted awareness or behavioural campaign can
+outperform a sophisticated new application if there is a stronger case that it would reduce the identified
+risk.
+
+3. Your Place and Team
+•
+•
+•
+
+You were pre-selected by the organisers. Your place is personal and cannot be transferred.
+If you cannot attend, tell us as early as possible so a reserve can be offered the place.
+All selected candidates must accept the code of conduct (section 7) before the day.
+
+4. Candidate Programme
+Candidate programme will be confirmed closer to the day.
+
+5. What to Bring
+•
+•
+•
+•
+•
+•
+
+Laptop, charger and any adapters (note: South African plugs are Type M/N; bring a multi-plug if
+travelling)
+Government-issued photo ID or student/employee card for check-in
+Phone and headphones
+Any hardware you plan to use (sensors, boards, cables)
+Water bottle, snacks and any dietary medication
+Accounts and tools set up in advance (see section 6)
+
+6. Preparing in Advance
+You may plan, research and set up tooling beforehand, but all project code and design work must be
+created during the event unless stated otherwise.
+Before the day:
+
+1.
+2.
+3.
+4.
+5.
+
+Meet your team and agree on roles (e.g. lead, developer, designer, presenter).
+Set up a shared code repository (empty is fine) and communication channel.
+Test that your development environment, APIs and accounts work.
+Review any provided datasets, APIs or credits: [link / details].
+Read the rules and judging criteria in this pack.
+
+Provided by organisers: [Wi-Fi, power, meals, cloud credits, datasets, hardware]
+
+7. Rules and Code of Conduct
+•
+•
+•
+•
+•
+•
+•
+
+Work must be original and created by your team during the event. Open-source libraries, APIs
+and templates are allowed if properly credited.
+No plagiarism, and no use of confidential or third-party proprietary data without permission.
+Teams must be respectful to participants, mentors, judges, staff and venue. Harassment or
+discrimination of any kind results in removal.
+Follow all venue safety, security and access instructions.
+Organisers may disqualify entries that break these rules.
+Intellectual property: [teams retain ownership / organiser receives a licence / other]. Confirm
+before the event.
+Data protection: do not upload personal information of real people. Organisers may photograph
+or record the event; let a staff member know if you do not consent.
+
+8. Judging
+Judging panel:
+The strongest solution is the one that presents the most credible pathway from a clearly defined visitor
+problem to measurable real-world impact. Judges will not reward technology for its own sake: a simple,
+well-evidenced intervention can beat a sophisticated one.
+Criterion
+
+Weighting
+
+Question teams must answer
+
+What judges look for
+
+Problem definition
+
+[20%]
+
+What specific visitor safety
+problem are you solving? Who
+is affected, and at what point
+in the visitor journey?
+
+A narrow, evidence-based
+problem tied to a real point
+of vulnerability
+
+Intervention
+
+[20%]
+
+What are you proposing, and
+how would it work?
+
+A clear, understandable
+intervention, whatever its
+type
+
+Risk-reduction logic
+
+[20%]
+
+Why should the intervention
+reduce the identified risk?
+
+A believable link between
+the intervention and the
+risk it targets
+
+Measurable impact
+
+[20%]
+
+How would we know that it
+worked?
+
+Defined measures, a
+baseline and a target
+outcome
+
+Criterion
+
+Weighting
+
+Question teams must answer
+
+What judges look for
+
+Pilot and scale
+
+[10%]
+
+Could it realistically be piloted
+and scaled?
+
+A practical pilot plan,
+partners and constraints
+
+Pitch
+
+[10%]
+
+All six questions answered
+within the pitch time
+
+Clear, concise and credible
+delivery
+
+Weightings are proposed and should be confirmed by the organisers before the pack is issued.
+Prizes: [To be confirmed by Tuesday, 24 November 2026]
+
+10. Pitch Expectations
+Six teams pitch. Each team has 5 minutes to pitch plus 3 minutes for questions, with a visible timer.
+Structure your pitch around the six questions judges will use:
+1.
+2.
+3.
+4.
+5.
+6.
+•
+•
+•
+•
+•
+
+What specific visitor safety problem are you solving?
+Who is affected, and at what point in the visitor journey?
+What are you proposing, and how would it work?
+Why should the intervention reduce the identified risk?
+How would we know that it worked?
+Could it realistically be piloted and scaled?
+Lead with the problem and the evidence for it, then show the intervention.
+Show a working demo or a clear walkthrough, but do not let it replace the case for impact.
+Keep to the time limit; practise once.
+Have a recorded backup in case of connectivity problems.
+Name every team member and what they contributed.
+
+11. Support on the Day
+•
+•
+•
+•
+
+Mentors: [Lwando & Omphile]
+Help desk: [Eudene & Bradley]
+First aid and safety: [Tarryn & Omphile]
+Wi-Fi: [Eudene & Bradley]
+
+12. Contacts and Next Steps
+Role
+
+Name
+
+Contact
+
+Event lead
+
+Lungiswa
+Khethelo
+
+Lungiswa.Khethelo@uvuafrica.org
+
+Logistics
+
+Shadly Frans /
+Lungiswa
+Khethelo
+
+Lungiswa.Khethelo@uvuafrica.org
+
+Technical Lead
+
+Shadly Frans
+
+Shadly.Frans@capaciti.org.za
+
+Checklist for candidates
+•
+•
+•
+•
+•
+•
+
+☐ Attendance confirmed
+☐ Team confirmed and named
+☐ Code of conduct read and accepted
+☐ Dev environment tested
+☐ Travel and arrival time planned
+☐ Dietary or accessibility needs sent to Technical or Event lead
+
+We look forward to seeing what you build!
+
+

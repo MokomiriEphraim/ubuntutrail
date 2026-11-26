@@ -1,0 +1,276 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SafeRide CT API",
+    "description": "Cape Town E-Hailing Scam Shield & CCID Escalation System",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://e29d-41-164-73-130.ngrok-free.app"
+    }
+  ],
+  "paths": {
+    "/api/verify-ride": {
+      "post": {
+        "summary": "Verify Ride",
+        "operationId": "verifyRide",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyRideRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/flag-incident": {
+      "post": {
+        "summary": "Flag Incident",
+        "operationId": "flagIncident",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FlagIncidentRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/case/{case_id}": {
+      "get": {
+        "summary": "Get Case Status",
+        "operationId": "getCaseStatus",
+        "parameters": [
+          {
+            "name": "case_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Case Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "VerifyRideRequest": {
+        "properties": {
+          "origin": {
+            "type": "string",
+            "title": "Origin",
+            "description": "Pickup location e.g. CTIA Airport, Long Street, Waterfront"
+          },
+          "destination": {
+            "type": "string",
+            "title": "Destination",
+            "description": "Dropoff location e.g. Sea Point, City Bowl, Camps Bay"
+          },
+          "quoted_fare_zar": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quoted Fare Zar",
+            "description": "Fare quoted by driver or shown on POS card machine in ZAR"
+          },
+          "home_currency": {
+            "type": "string",
+            "title": "Home Currency",
+            "description": "Visitor home currency code: USD, EUR, GBP, or ZAR",
+            "default": "USD"
+          },
+          "mentions_card_machine": {
+            "type": "boolean",
+            "title": "Mentions Card Machine",
+            "description": "True if driver asks tourist to tap a physical card machine",
+            "default": false
+          },
+          "scam_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scam Description",
+            "description": "Any suspicious behavior e.g. tout outside pickup bay"
+          }
+        },
+        "type": "object",
+        "required": [
+          "origin",
+          "destination"
+        ],
+        "title": "VerifyRideRequest"
+      },
+      "FlagIncidentRequest": {
+        "properties": {
+          "location_label": {
+            "type": "string",
+            "title": "Location Label",
+            "description": "Where it happened e.g. CTIA Arrivals, Bree Street"
+          },
+          "scam_type": {
+            "type": "string",
+            "title": "Scam Type",
+            "description": "OVERCHARGE, CARD_FRAUD, or IMPERSONATION"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary",
+            "description": "Short description of what happened"
+          },
+          "quoted_fare_zar": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quoted Fare Zar",
+            "description": "Quoted scam fare if applicable",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "location_label",
+          "scam_type",
+          "summary"
+        ],
+        "title": "FlagIncidentRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      }
+    }
+  }
+}

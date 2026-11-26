@@ -1,0 +1,6 @@
+{
+  "name": "SafeRide CT",
+  "description": "Cape Town tourist safety assistant for robbery and theft reporting, verified safe points, and transparent post-incident case tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
